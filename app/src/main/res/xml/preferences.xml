@@ -1,0 +1,57 @@
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="@string/pref_general">
+
+        <DropDownPreference
+            android:defaultValue="-1"
+            android:entries="@array/theme_texts"
+            android:entryValues="@array/theme_values"
+            android:icon="@drawable/ic_dark_mode"
+            android:key="dark_theme"
+            android:summary="%s"
+            android:title="@string/pref_dark_theme" />
+
+        <io.github.jqssun.gpssetter.ui.AccentPreference
+            android:key="accent_color"
+            android:icon="@drawable/ic_dark_mode"
+            android:selectable="false"
+            android:title="@string/pref_accent_color" />
+
+        <DropDownPreference
+            android:title="@string/pref_map"
+            android:summary="%s"
+            android:icon="@drawable/ic_map_type"
+            android:key="map_type"
+            android:dialogTitle="@string/pref_map_type_title"
+            android:entries="@array/map_type"
+            android:entryValues="@array/map_value"
+            android:defaultValue="1" />
+
+        <SwitchPreferenceCompat
+            android:title="@string/pref_check_update"
+            android:summary="@string/pref_check_update_summary"
+            android:icon="@drawable/ic_update"
+            android:widgetLayout="@layout/preference_switch_widget"
+            android:key="update_disabled"
+            android:defaultValue="false" />
+
+        <Preference
+            android:title="@string/pref_joystick"
+            android:summary="@string/pref_joystick_summary"
+            android:icon="@drawable/ic_joystick"
+            android:key="joystick_enabled"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_about_category">
+
+        <Preference
+            android:key="about"
+            android:icon="@drawable/ic_outline_info_24"
+            android:title="@string/pref_about" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

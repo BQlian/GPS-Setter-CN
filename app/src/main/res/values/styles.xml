@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Once / Loop / Ping-pong: tight padding so "Ping-pong" fits a third of the panel -->
+    <style name="RouteModeButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="GlassFab" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">@color/glass_fill</item>
+        <item name="strokeColor">@color/glass_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="iconTint">@color/glass_ink</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- Bottom nav: accent pill behind the selected icon; colours from the glass_* / bar_bg tokens -->
+    <style name="TacticalBottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/bar_bg</item>
+        <item name="itemIconTint">@color/nav_icon</item>
+        <item name="itemTextColor">@color/nav_label</item>
+        <item name="itemActiveIndicatorStyle">@style/TacticalNavIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+    <style name="TacticalNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/colorPrimaryContainer</item>
+    </style>
+
+    <style name="GPSSetterOverflowMenu" parent="@style/Widget.MaterialComponents.PopupMenu.Overflow">
+        <item name="android:popupBackground">@drawable/background_menu</item>
+    </style>
+
+
+</resources>

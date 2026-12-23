@@ -1,0 +1,23 @@
+# Gradle 编译产生的缓存和构建文件
+.gradle/
+build/
+*/build/
+
+# Android Studio / IDE 配置文件
+.idea/
+*.iml
+local.properties
+
+# 打包出来的安装包
+*.apk
+*.ap_
+*.aab
+
+# 日志文件
+*.log
+
+# Windows 系统缓存文件
+Thumbs.db
+
+# macOS 系统缓存文件
+.DS_Store
