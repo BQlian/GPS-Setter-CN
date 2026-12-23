@@ -99,7 +99,7 @@ dependencies {
     implementation 'org.lsposed.hiddenapibypass:hiddenapibypass:4.3'
 
     // use microg (apache 2.0) and maplibre (bsd 2-clause)
-    fossImplementation 'org.microg.gms:play-services-location:0.3.6.244735'
+    fossImplementation 'org.microg.gms:play-services-location:0.3.14.250932'
     fossImplementation ('org.maplibre.gl:android-sdk:11.8.2') 
     /* {
         exclude group: 'com.google.android.gms'
